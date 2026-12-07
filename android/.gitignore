@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+
+# Local Android signing keys and certificates
+/keystore/
+*.jks
+*.keystore
+*.p12
