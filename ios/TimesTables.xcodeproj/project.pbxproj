@@ -1,0 +1,787 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		3503FF411BAD4D242D278D35 /* AppLanguage.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppLanguage.swift;
+			sourceTree = "<group>";
+		};
+		50071FC3D5B93073BD5C1EB7 /* TimesTablesApp.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TimesTablesApp.swift;
+			sourceTree = "<group>";
+		};
+		13C4608B5138EBE9B3A45A55 /* App */ = {
+			isa = PBXGroup;
+			name = App;
+			children = (
+				3503FF411BAD4D242D278D35 /* AppLanguage.swift */,
+				50071FC3D5B93073BD5C1EB7 /* TimesTablesApp.swift */,
+				8873151C067A966D8A2B0623 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8873151C067A966D8A2B0623 /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		35653D0B8128E9A35487A591 /* ArithmeticGeneration.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ArithmeticGeneration.swift;
+			sourceTree = "<group>";
+		};
+		31BD5C10083F47B3B5CF134E /* Worksheet.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Worksheet.swift;
+			sourceTree = "<group>";
+		};
+		77F0FA81B3CCA631D059D0BA /* Calculation.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Calculation.swift;
+			sourceTree = "<group>";
+		};
+		E177C8A93AFFA7E7ABA5794C /* PracticeClock.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PracticeClock.swift;
+			sourceTree = "<group>";
+		};
+		D82FDB8AB39EE01F27AFEC67 /* PracticeSession.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PracticeSession.swift;
+			sourceTree = "<group>";
+		};
+		28A0F7E2D6451F4ADAAB6843 /* StrategyHints.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = StrategyHints.swift;
+			sourceTree = "<group>";
+		};
+		28587FB78871293E7C05746A /* TableGeneration.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TableGeneration.swift;
+			sourceTree = "<group>";
+		};
+		6CA83666B273A91DAE3D1961 /* Domain */ = {
+			isa = PBXGroup;
+			name = Domain;
+			children = (
+				35653D0B8128E9A35487A591 /* ArithmeticGeneration.swift */,
+				77F0FA81B3CCA631D059D0BA /* Calculation.swift */,
+				31BD5C10083F47B3B5CF134E /* Worksheet.swift */,
+				E177C8A93AFFA7E7ABA5794C /* PracticeClock.swift */,
+				D82FDB8AB39EE01F27AFEC67 /* PracticeSession.swift */,
+				28A0F7E2D6451F4ADAAB6843 /* StrategyHints.swift */,
+				28587FB78871293E7C05746A /* TableGeneration.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		A84048ADA1F2C8F64C312604 /* EducatorView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = EducatorView.swift;
+			sourceTree = "<group>";
+		};
+		E213207B3CAF4DEA93626387 /* WorksheetEntry.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = WorksheetEntry.swift;
+			sourceTree = "<group>";
+		};
+		56303A974A76C91AA69E63D7 /* LearnerViews.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LearnerViews.swift;
+			sourceTree = "<group>";
+		};
+		375365B674D424D66FBF1F73 /* PracticeDialog.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PracticeDialog.swift;
+			sourceTree = "<group>";
+		};
+		DE490355B4541B8C95887692 /* PracticeModel.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PracticeModel.swift;
+			sourceTree = "<group>";
+		};
+		2E52B6F94EA7049DABF22E85 /* PracticeRoot.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PracticeRoot.swift;
+			sourceTree = "<group>";
+		};
+		E64DA6756D6CF253E6CA6FFA /* Features */ = {
+			isa = PBXGroup;
+			name = Features;
+			children = (
+				A84048ADA1F2C8F64C312604 /* EducatorView.swift */,
+				56303A974A76C91AA69E63D7 /* LearnerViews.swift */,
+				E213207B3CAF4DEA93626387 /* WorksheetEntry.swift */,
+				375365B674D424D66FBF1F73 /* PracticeDialog.swift */,
+				DE490355B4541B8C95887692 /* PracticeModel.swift */,
+				2E52B6F94EA7049DABF22E85 /* PracticeRoot.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		B5A48440E886AED5527B67C5 /* LearnerStore.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LearnerStore.swift;
+			sourceTree = "<group>";
+		};
+		D36FF5586B38A8B2B5AB4841 /* Persistence */ = {
+			isa = PBXGroup;
+			name = Persistence;
+			children = (
+				B5A48440E886AED5527B67C5 /* LearnerStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		46F7A04154AD27DC050ABE0D /* PracticeLayout.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PracticeLayout.swift;
+			sourceTree = "<group>";
+		};
+		828483F7B8E171236A2391BC /* iPad Presentation */ = {
+			isa = PBXGroup;
+			name = "iPad Presentation";
+			children = (
+				46F7A04154AD27DC050ABE0D /* PracticeLayout.swift */,
+			);
+			path = ../ipados/Presentation;
+			sourceTree = "<group>";
+		};
+		823069D53EBEA6FC1C67AC9E /* Localizable.xcstrings */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json.xcstrings;
+			path = Localizable.xcstrings;
+			sourceTree = "<group>";
+		};
+		05529D7BAF9BE1F1AD75AA78 /* Assets.xcassets */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		369366657F0CC118760331FE /* Resources */ = {
+			isa = PBXGroup;
+			name = Resources;
+			children = (
+				823069D53EBEA6FC1C67AC9E /* Localizable.xcstrings */,
+				05529D7BAF9BE1F1AD75AA78 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D9F06680AAB239AD183A9B7B /* ArithmeticGenerationTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ArithmeticGenerationTests.swift;
+			sourceTree = "<group>";
+		};
+		B747CD1EA50EFF546FFA4B9B /* CalculationTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CalculationTests.swift;
+			sourceTree = "<group>";
+		};
+		5E42905217D86540B118AC60 /* TableGenerationTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TableGenerationTests.swift;
+			sourceTree = "<group>";
+		};
+		6DC4FAD667A85B8567F612FB /* Tests */ = {
+			isa = PBXGroup;
+			name = Tests;
+			children = (
+				D9F06680AAB239AD183A9B7B /* ArithmeticGenerationTests.swift */,
+				B747CD1EA50EFF546FFA4B9B /* CalculationTests.swift */,
+				5E42905217D86540B118AC60 /* TableGenerationTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E3942B223A4B901F3F63D186 /* PracticeFlowTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PracticeFlowTests.swift;
+			sourceTree = "<group>";
+		};
+		121BB60E85DEE453365B9ECD /* UITests */ = {
+			isa = PBXGroup;
+			name = UITests;
+			children = (
+				E3942B223A4B901F3F63D186 /* PracticeFlowTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		65F25BB05DEAC5849554483B /* TabletLayoutTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TabletLayoutTests.swift;
+			sourceTree = "<group>";
+		};
+		121B3C9AF92BBEBAACCEFA41 /* iPad UI Tests */ = {
+			isa = PBXGroup;
+			name = "iPad UI Tests";
+			children = (
+				65F25BB05DEAC5849554483B /* TabletLayoutTests.swift */,
+			);
+			path = ../ipados/UITests;
+			sourceTree = "<group>";
+		};
+		15587B681A098A21E836F5CF /* TimesTables.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = TimesTables.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		EC391011CEC410420AD007BB /* TimesTablesTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = TimesTablesTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		9C25A55DA4B76122018FAC24 /* TimesTablesUITests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = TimesTablesUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		AE7805B56D1DCAFAA071416F /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			children = (
+				15587B681A098A21E836F5CF /* TimesTables.app */,
+				EC391011CEC410420AD007BB /* TimesTablesTests.xctest */,
+				9C25A55DA4B76122018FAC24 /* TimesTablesUITests.xctest */,
+			);
+			sourceTree = "<group>";
+		};
+		19F479106CE8C3BA8C106518 /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				13C4608B5138EBE9B3A45A55 /* App */,
+				6CA83666B273A91DAE3D1961 /* Domain */,
+				E64DA6756D6CF253E6CA6FFA /* Features */,
+				D36FF5586B38A8B2B5AB4841 /* Persistence */,
+				828483F7B8E171236A2391BC /* iPad Presentation */,
+				369366657F0CC118760331FE /* Resources */,
+				6DC4FAD667A85B8567F612FB /* Tests */,
+				121BB60E85DEE453365B9ECD /* UITests */,
+				121B3C9AF92BBEBAACCEFA41 /* iPad UI Tests */,
+				AE7805B56D1DCAFAA071416F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A3E40AD4E70C6C37E251495 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = com.danielhoop.timestables;
+				INFOPLIST_FILE = App/Info.plist;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		06812FC2D0A0D29795A8BCFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = com.danielhoop.timestables;
+				INFOPLIST_FILE = App/Info.plist;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Release;
+		};
+		665FF2EC68FFE6435FF52953 /* TimesTables build configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A3E40AD4E70C6C37E251495 /* Debug */,
+				06812FC2D0A0D29795A8BCFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F40ECAFE6A1150D24590CD93 /* AppLanguage.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 3503FF411BAD4D242D278D35 /* AppLanguage.swift */;
+		};
+		58A8DF706B4B5E3F83EE7295 /* TimesTablesApp.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 50071FC3D5B93073BD5C1EB7 /* TimesTablesApp.swift */;
+		};
+		993BDE349C2F04735786D140 /* ArithmeticGeneration.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 35653D0B8128E9A35487A591 /* ArithmeticGeneration.swift */;
+		};
+		46328F3B4595CE40A833A1F7 /* Calculation.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 77F0FA81B3CCA631D059D0BA /* Calculation.swift */;
+		};
+		439F2D60D2FF232E65537974 /* PracticeClock.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = E177C8A93AFFA7E7ABA5794C /* PracticeClock.swift */;
+		};
+		FC77ED9E917626FE46CB8D85 /* PracticeSession.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = D82FDB8AB39EE01F27AFEC67 /* PracticeSession.swift */;
+		};
+		265683C8D57C1B49666482D8 /* StrategyHints.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 28A0F7E2D6451F4ADAAB6843 /* StrategyHints.swift */;
+		};
+		08FA40A8590D6781AC76C83D /* TableGeneration.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 28587FB78871293E7C05746A /* TableGeneration.swift */;
+		};
+		931AD105C911B1AA67767E62 /* EducatorView.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = A84048ADA1F2C8F64C312604 /* EducatorView.swift */;
+		};
+		9174F9B2547BFD40F10711AE /* LearnerViews.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 56303A974A76C91AA69E63D7 /* LearnerViews.swift */;
+		};
+		0455D5FA264BE66AE51C1753 /* PracticeDialog.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 375365B674D424D66FBF1F73 /* PracticeDialog.swift */;
+		};
+		AFC3D43E0668976855747F89 /* PracticeModel.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = DE490355B4541B8C95887692 /* PracticeModel.swift */;
+		};
+		B896894E1E30E141F9B221BB /* PracticeRoot.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 2E52B6F94EA7049DABF22E85 /* PracticeRoot.swift */;
+		};
+		735256B45E8500B53C82D950 /* LearnerStore.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = B5A48440E886AED5527B67C5 /* LearnerStore.swift */;
+		};
+		168F7E03870495A37FB113DD /* PracticeLayout.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 46F7A04154AD27DC050ABE0D /* PracticeLayout.swift */;
+		};
+		FA6E58F025C94C368829BA45 /* Worksheet.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 31BD5C10083F47B3B5CF134E /* Worksheet.swift */;
+		};
+		0BD60DF1D3AE402485351110 /* WorksheetEntry.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = E213207B3CAF4DEA93626387 /* WorksheetEntry.swift */;
+		};
+		243EC8782FB2D7ED8D345B9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F40ECAFE6A1150D24590CD93 /* AppLanguage.swift */,
+				58A8DF706B4B5E3F83EE7295 /* TimesTablesApp.swift */,
+				993BDE349C2F04735786D140 /* ArithmeticGeneration.swift */,
+				46328F3B4595CE40A833A1F7 /* Calculation.swift */,
+				FA6E58F025C94C368829BA45 /* Worksheet.swift */,
+				439F2D60D2FF232E65537974 /* PracticeClock.swift */,
+				FC77ED9E917626FE46CB8D85 /* PracticeSession.swift */,
+				265683C8D57C1B49666482D8 /* StrategyHints.swift */,
+				08FA40A8590D6781AC76C83D /* TableGeneration.swift */,
+				931AD105C911B1AA67767E62 /* EducatorView.swift */,
+				9174F9B2547BFD40F10711AE /* LearnerViews.swift */,
+				0BD60DF1D3AE402485351110 /* WorksheetEntry.swift */,
+				0455D5FA264BE66AE51C1753 /* PracticeDialog.swift */,
+				AFC3D43E0668976855747F89 /* PracticeModel.swift */,
+				B896894E1E30E141F9B221BB /* PracticeRoot.swift */,
+				735256B45E8500B53C82D950 /* LearnerStore.swift */,
+				168F7E03870495A37FB113DD /* PracticeLayout.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7ACD6D21402092A9CDA33339 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9AAC634C0DB67BB2064F3E0D /* Localizable.xcstrings */ = {
+			isa = PBXBuildFile;
+			fileRef = 823069D53EBEA6FC1C67AC9E /* Localizable.xcstrings */;
+		};
+		60A33CCB773AFFD16A60C7B4 /* Assets.xcassets */ = {
+			isa = PBXBuildFile;
+			fileRef = 05529D7BAF9BE1F1AD75AA78 /* Assets.xcassets */;
+		};
+		2397192C07FCB5AB48524C6D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9AAC634C0DB67BB2064F3E0D /* Localizable.xcstrings */,
+				60A33CCB773AFFD16A60C7B4 /* Assets.xcassets */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3F989BA2D50AFD94E53D2200 /* TimesTables */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 665FF2EC68FFE6435FF52953 /* TimesTables build configurations */;
+			buildPhases = (
+				243EC8782FB2D7ED8D345B9D /* Sources */,
+				7ACD6D21402092A9CDA33339 /* Frameworks */,
+				2397192C07FCB5AB48524C6D /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = TimesTables;
+			productName = TimesTables;
+			productReference = 15587B681A098A21E836F5CF /* TimesTables.app */;
+			productType = "com.apple.product-type.application";
+		};
+		201890E5B6391AFF9DF1CCD5 /* TimesTables proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3F989BA2D50AFD94E53D2200 /* TimesTables */;
+			remoteInfo = TimesTables;
+		};
+		FFC055983D940B96464DC189 /* TimesTables */ = {
+			isa = PBXTargetDependency;
+			target = 3F989BA2D50AFD94E53D2200 /* TimesTables */;
+			targetProxy = 201890E5B6391AFF9DF1CCD5 /* TimesTables proxy */;
+		};
+		C3D34CC622BA430572264C00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.danielhoop.timestables.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TimesTables.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TimesTables";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = Debug;
+		};
+		DAA5B22F02230D1A9D1C9928 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.danielhoop.timestables.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TimesTables.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TimesTables";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = Release;
+		};
+		D22C5214737EAB3636B70D8F /* TimesTablesTests build configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3D34CC622BA430572264C00 /* Debug */,
+				DAA5B22F02230D1A9D1C9928 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		982B5C5A521F6D9301D44214 /* ArithmeticGenerationTests.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = D9F06680AAB239AD183A9B7B /* ArithmeticGenerationTests.swift */;
+		};
+		1D9B07CE9595473050D515A4 /* CalculationTests.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = B747CD1EA50EFF546FFA4B9B /* CalculationTests.swift */;
+		};
+		9654DAA6F29A57BF0D4F9E0B /* TableGenerationTests.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 5E42905217D86540B118AC60 /* TableGenerationTests.swift */;
+		};
+		63A4E9126ABE429863021C97 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				982B5C5A521F6D9301D44214 /* ArithmeticGenerationTests.swift */,
+				1D9B07CE9595473050D515A4 /* CalculationTests.swift */,
+				9654DAA6F29A57BF0D4F9E0B /* TableGenerationTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA6FDFDC63692BAD963828B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F0C717FE5D54036DA68F45B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9AFD886A948D1C149C4DFB68 /* TimesTablesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D22C5214737EAB3636B70D8F /* TimesTablesTests build configurations */;
+			buildPhases = (
+				63A4E9126ABE429863021C97 /* Sources */,
+				EA6FDFDC63692BAD963828B3 /* Frameworks */,
+				2F0C717FE5D54036DA68F45B /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+				FFC055983D940B96464DC189 /* TimesTables */,
+			);
+			name = TimesTablesTests;
+			productName = TimesTablesTests;
+			productReference = EC391011CEC410420AD007BB /* TimesTablesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B8996049065785F24BD3545E /* TimesTables proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3F989BA2D50AFD94E53D2200 /* TimesTables */;
+			remoteInfo = TimesTables;
+		};
+		BEB8D270F9CDC754A81878FE /* TimesTables */ = {
+			isa = PBXTargetDependency;
+			target = 3F989BA2D50AFD94E53D2200 /* TimesTables */;
+			targetProxy = B8996049065785F24BD3545E /* TimesTables proxy */;
+		};
+		BBF46A7867369F6A4290643A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.danielhoop.timestables.uitests;
+				TEST_TARGET_NAME = TimesTables;
+			};
+			name = Debug;
+		};
+		FB2D56B513A404D91C76B52A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.danielhoop.timestables.uitests;
+				TEST_TARGET_NAME = TimesTables;
+			};
+			name = Release;
+		};
+		963F2511BF1C2C47EA424E92 /* TimesTablesUITests build configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBF46A7867369F6A4290643A /* Debug */,
+				FB2D56B513A404D91C76B52A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CDAAD33A66285C8B71FFED3 /* PracticeFlowTests.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = E3942B223A4B901F3F63D186 /* PracticeFlowTests.swift */;
+		};
+		EC4D964C60190264BBC9D044 /* TabletLayoutTests.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 65F25BB05DEAC5849554483B /* TabletLayoutTests.swift */;
+		};
+		DDDD0DCF66DD5FEF49B4AFC3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CDAAD33A66285C8B71FFED3 /* PracticeFlowTests.swift */,
+				EC4D964C60190264BBC9D044 /* TabletLayoutTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A44CFE8A5BAAED58FA2E8B9B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B633FE4826837ED05E30D454 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF6DFE26E379671406741A7 /* TimesTablesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 963F2511BF1C2C47EA424E92 /* TimesTablesUITests build configurations */;
+			buildPhases = (
+				DDDD0DCF66DD5FEF49B4AFC3 /* Sources */,
+				A44CFE8A5BAAED58FA2E8B9B /* Frameworks */,
+				B633FE4826837ED05E30D454 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+				BEB8D270F9CDC754A81878FE /* TimesTables */,
+			);
+			name = TimesTablesUITests;
+			productName = TimesTablesUITests;
+			productReference = 9C25A55DA4B76122018FAC24 /* TimesTablesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6F0A4CC74192D9E5C67D4404 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				CLANG_ANALYZER_NONNULL = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		06C66BBD3BF4828F0C034C49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				CLANG_ANALYZER_NONNULL = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AF797F0382D714D04A261BC4 /* Project build configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F0A4CC74192D9E5C67D4404 /* Debug */,
+				06C66BBD3BF4828F0C034C49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		244210E48437B6556980A702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					3F989BA2D50AFD94E53D2200 /* TimesTables */ = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					9AFD886A948D1C149C4DFB68 /* TimesTablesTests */ = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 3F989BA2D50AFD94E53D2200 /* TimesTables */;
+					};
+					AEF6DFE26E379671406741A7 /* TimesTablesUITests */ = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 3F989BA2D50AFD94E53D2200 /* TimesTables */;
+					};
+				};
+			};
+			buildConfigurationList = AF797F0382D714D04A261BC4 /* Project build configurations */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"de-CH",
+				de,
+				"de-AT",
+				es,
+				fr,
+				it,
+				nl,
+			);
+			mainGroup = 19F479106CE8C3BA8C106518 /* Project */;
+			productRefGroup = AE7805B56D1DCAFAA071416F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3F989BA2D50AFD94E53D2200 /* TimesTables */,
+				9AFD886A948D1C149C4DFB68 /* TimesTablesTests */,
+				AEF6DFE26E379671406741A7 /* TimesTablesUITests */,
+			);
+		};
+	};
+	rootObject = 244210E48437B6556980A702 /* Project object */;
+}
