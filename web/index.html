@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Times Tables</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2367468e'/%3E%3Cpath d='M21 21l22 22m0-22L21 43' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="app-header">
+      <button
+        id="theme-toggle"
+        type="button"
+        aria-label="Dark mode"
+        aria-pressed="false"
+      >
+        <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+        </svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2a9 9 0 1 0 11 11Z" />
+        </svg>
+      </button>
+    </header>
+    <main id="app"></main>
+    <aside class="status">
+      <p id="practice-status" role="status"></p>
+      <p id="storage-status" role="status"></p>
+      <button id="retry-storage" hidden>Retry saving</button>
+    </aside>
+    <footer class="page-footer">
+      <div class="status">
+        <p id="offline-status" role="status"></p>
+        <p id="storage-about"></p>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

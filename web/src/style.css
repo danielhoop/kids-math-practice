@@ -1,0 +1,453 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color-scheme: light dark;
+  color: light-dark(#25232a, #ede9f3);
+  background: light-dark(#f2f1f5, #201c27);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+}
+.app-header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.5rem clamp(1rem, 5vw, 3rem) 0;
+}
+#theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  padding: 0;
+}
+#theme-toggle svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+:root[data-theme="dark"] .theme-sun,
+:root[data-theme="light"] .theme-moon {
+  display: none;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .theme-moon {
+    display: none;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .theme-sun {
+    display: none;
+  }
+}
+main {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 720px;
+  margin-inline: auto;
+  padding: clamp(1rem, 5vw, 3rem);
+}
+main:has(> #home-screen) {
+  flex: 1;
+  display: grid;
+  align-content: center;
+  text-align: center;
+}
+#home-screen {
+  margin: 0;
+}
+#home-screen + p {
+  margin: 0.75rem 0 1.5rem;
+}
+#home-screen ~ #clock-display {
+  margin: 1rem 0 0;
+}
+#home-screen ~ #clock-display:empty {
+  display: none;
+}
+h1 {
+  color: light-dark(#573d80, #d4b8f9);
+}
+.mode-heading {
+  text-align: center;
+}
+.active-division-remainder input {
+  outline: 2px solid light-dark(#67468e, #d4b8f9);
+  outline-offset: -2px;
+  color: light-dark(#67468e, #d4b8f9);
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  background: light-dark(#67468e, #7955a4);
+  color: white;
+  border: 0;
+  border-radius: 0.6rem;
+  padding: 0.8rem 1.2rem;
+  cursor: pointer;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #a579e1;
+  outline-offset: 3px;
+}
+.operator-picker {
+  --operator-gap: 0.5rem;
+  display: grid;
+  gap: var(--operator-gap);
+  width: min(100%, 24rem);
+  margin-inline: auto;
+}
+.operator-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--operator-gap);
+}
+.operator-picker button {
+  padding-inline: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.operator-picker > button {
+  justify-self: center;
+  width: calc((100% - var(--operator-gap)) / 2);
+}
+.home-actions {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  margin-top: 2.125rem;
+}
+.home-clocks {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+form {
+  display: grid;
+  gap: 1rem;
+  max-width: 26rem;
+}
+label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+label:has(> input[type="checkbox"]) {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  cursor: pointer;
+}
+input[type="checkbox"] {
+  appearance: none;
+  box-sizing: border-box;
+  position: relative;
+  flex: 0 0 auto;
+  width: 3.25rem;
+  height: 2rem;
+  margin: 0;
+  border: 2px solid light-dark(#777, #a096ad);
+  border-radius: 1rem;
+  background: light-dark(#e1dfe6, #504a58);
+  cursor: pointer;
+}
+input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  top: 0.25rem;
+  left: 0.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: light-dark(#777, #c9c2cf);
+  transition: transform 120ms ease;
+}
+input[type="checkbox"]:checked {
+  border-color: light-dark(#67468e, #d4b8f9);
+  background: light-dark(#67468e, #d4b8f9);
+}
+input[type="checkbox"]:checked::after {
+  transform: translateX(1.25rem);
+  background: light-dark(#fff, #392351);
+}
+#early-options:not([hidden]) {
+  display: grid;
+  gap: 1rem;
+}
+input:not([type="checkbox"]),
+select {
+  box-sizing: border-box;
+  padding: 0.6rem;
+  border: 1px solid light-dark(#777, #a096ad);
+  border-radius: 0.4rem;
+  max-width: 100%;
+}
+.outlined-field {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+.outlined-field input:not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+  height: 3.5rem;
+  padding: 0.75rem;
+  background: transparent;
+  border: 1px solid light-dark(#777, #a096ad);
+  border-radius: 0.25rem;
+  color: inherit;
+}
+.outlined-field__label {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0.7rem;
+  max-width: calc(100% - 1.4rem);
+  padding: 0 0.25rem;
+  transform: translateY(-50%);
+  background: light-dark(#f2f1f5, #201c27);
+  color: light-dark(#514c58, #d1c7d9);
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+.outlined-field:focus-within .outlined-field__label {
+  color: light-dark(#573d80, #d4b8f9);
+}
+.outlined-field input:focus-visible {
+  outline: 2px solid light-dark(#67468e, #d4b8f9);
+  outline-offset: -2px;
+}
+.equation {
+  font-size: clamp(2rem, 9vw, 4rem);
+}
+[role="alert"] {
+  color: light-dark(#a01d32, #ffb2bf);
+  min-height: 1em;
+}
+.actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+fieldset {
+  border: 1px solid light-dark(#aaa, #746982);
+  border-radius: 0.5rem;
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+  gap: 0.7rem;
+}
+li {
+  margin: 0.7rem 0;
+}
+dialog {
+  color: inherit;
+  background: light-dark(#fff, #30283a);
+  max-width: min(90vw, 30rem);
+  border: 0;
+  border-radius: 0.8rem;
+  padding: 1.5rem;
+  box-shadow: 0 1rem 3rem #0005;
+}
+dialog::backdrop {
+  background: #0008;
+}
+dialog p {
+  font-size: 1.5rem;
+}
+dialog pre {
+  overflow: auto;
+  font-size: clamp(0.85rem, 3vw, 1.2rem);
+  line-height: 1.55;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
+.status {
+  width: 100%;
+  max-width: 720px;
+  margin-inline: auto;
+  padding: 0 clamp(1rem, 5vw, 3rem);
+  box-sizing: border-box;
+}
+.page-footer {
+  margin-top: auto;
+  padding: 0.75rem 0;
+  border-top: 1px solid light-dark(#d4d4d4, #54495f);
+  font-size: 0.875rem;
+}
+.page-footer p {
+  margin: 0.25rem 0;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.tiles button {
+  padding: 0.6rem 0.25rem;
+  min-height: 58px;
+  border-radius: 16px;
+  font-size: 1.4rem;
+  position: relative;
+}
+.tiles small,
+.sign {
+  display: block;
+}
+.sign {
+  font-size: 2rem;
+}
+[data-calculator] .sign {
+  display: inline-block;
+  vertical-align: middle;
+}
+.status p:empty {
+  display: none;
+}
+.equation {
+  overflow-wrap: anywhere;
+}
+dialog {
+  box-sizing: border-box;
+  max-height: 90dvh;
+  overflow: auto;
+}
+fieldset {
+  min-width: 0;
+}
+#practice-status {
+  color: light-dark(#216230, #a2e6ae);
+}
+
+body.practice-wrong {
+  background: light-dark(#f2b8b5, #482833);
+  min-height: 100dvh;
+}
+dialog[data-dialog="correction"],
+dialog[data-dialog="retry"] {
+  background: light-dark(#d4d4d4, #382d42);
+  width: min(90vw, 30rem);
+}
+dialog .dialog-equation {
+  font-size: clamp(1.65rem, 8vw, 2.5rem);
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+  margin: 0 0 1rem;
+}
+dialog[data-dialog="correction"] .actions {
+  justify-content: center;
+}
+dialog[data-dialog="retry"] form {
+  margin: auto;
+}
+dialog[data-dialog="retry"] input {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.table-picker {
+  border: 0;
+  margin: 0 0 0.5rem;
+  padding: 0;
+}
+.tiles button[value="0"] {
+  grid-column: 2;
+}
+.tiles small {
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+  font-size: 0.65rem;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.table-picker + label + [role="alert"]:empty {
+  margin: 0;
+  min-height: 0;
+}
+.worksheet {
+  --worksheet-background: light-dark(#f2f1f5, #201c27);
+  display: grid;
+  width: min(100%, calc(var(--worksheet-columns) * 3.1rem));
+  grid-template-columns: repeat(var(--worksheet-columns), minmax(0, 1fr));
+  grid-auto-rows: minmax(.85rem, auto);
+  margin: .65rem auto;
+  align-items: center;
+  text-align: center;
+  font: 1.6rem/1.2 ui-monospace, monospace;
+}
+dialog .worksheet {
+  --worksheet-background: light-dark(#d4d4d4, #382d42);
+}
+.worksheet-rule { border-bottom: 2px solid currentColor; z-index: 0; }
+.worksheet-bracket { border-right: 2px solid currentColor; align-self: stretch; margin-top: -.45rem; }
+.active-multiplier { font-weight: bold; text-decoration: underline; text-underline-offset: .15em; }
+.work-cell { z-index: 1; padding: 1px; color: inherit; }
+.work-cell[hidden], .worksheet [hidden] { display: none; }
+.work-cell input, .work-cell button {
+  box-sizing: border-box; width: 100%; min-width: 0; height: 2.65rem;
+  text-align: center; padding: 0; margin: 0; font: inherit;
+}
+.worksheet input:focus-visible { outline: none; }
+.work-carry { font-size: .95rem; width: 65%; padding: 0; justify-self: center; position: relative; background: var(--worksheet-background); }
+.work-carry input { height: 1.45rem; background: var(--worksheet-background); }
+.worksheet-spaced-row { margin-top: 0.75rem; }
+.work-carry-next-row { align-self: end; transform: translateY(calc(50% + 0.375rem)); z-index: 2; background: transparent; }
+.work-borrow::before { content: "−"; position: absolute; right: 100%; top: .2rem; }
+.work-cell input:disabled { opacity: .65; }
+.work-cell[data-feedback="correct"] input, .work-cell[data-feedback="correct"] button { background: #b8e6c0; color: #171717; }
+.work-cell[data-feedback="wrong"] input, .work-cell[data-feedback="wrong"] button { background: #f2b8b5; color: #171717; }
+.division-inline .work-cell { display: inline-block; width: 2.65rem; vertical-align: middle; }
+.stacked-addition { white-space: pre; text-align: right; width: max-content; margin-inline: auto; font-family: ui-monospace, monospace; }
+.calculator-icon {
+  position: relative; display: inline-block; vertical-align: middle;
+  width: .85rem; height: 1.15rem; border: 1.5px solid currentColor; border-radius: .2rem;
+}
+.calculator-icon::before { content: ""; position: absolute; inset: 28% 15% auto; border-top: 1.5px solid currentColor; }
+.calculator-icon::after {
+  content: ""; position: absolute; top: 48%; left: 23%; width: 2px; height: 2px;
+  border-radius: 50%; background: currentColor; box-shadow: .3rem 0, 0 .25rem, .3rem .25rem;
+}
